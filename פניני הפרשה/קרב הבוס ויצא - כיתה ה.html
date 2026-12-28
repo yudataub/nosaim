@@ -84,7 +84,7 @@
 <button class="mute" id="mute" type="button" aria-label="צלילים">🔊</button>
 <div class="wrap">
   <h1>🪨 קרב הבוס – פרשת ויצא</h1>
-  <p class="sub">כיתה ה' · השלב השלישי בסולם הפרשה · <a href="https://www.kol-toda.co.il/pninei/">כל המבדקים</a></p>
+  <p class="sub">כיתה ה' · השלב השלישי בסולם הפרשה · <a href="https://www.kol-toda.co.il/pninei/bereshit/">כל המבדקים</a></p>
   <div class="arena" aria-hidden="true">
     <div class="well"></div><div class="water" id="water"></div>
     <div class="stone" id="stone"><svg viewBox="0 0 130 96"><path d="M12 70 C4 40 30 8 66 8 C104 8 128 34 122 62 C118 84 94 92 64 90 C34 92 16 86 12 70Z" fill="var(--stone)"/>
@@ -389,7 +389,7 @@ function finish(kab) {
     '<div class="blessing">' + esc(CONFIG.BLESSING) + '</div>' +
     '<div id="send" class="note">שומר את התוצאה...</div>' +
     '<button class="primary" id="again" type="button">לשחק שוב 🔄</button>' +
-    '<a class="secondary" href="https://www.kol-toda.co.il/pninei/">🗂 לכל המבדקים ולכתרי הכיתות</a>';
+    '<a class="secondary" href="https://www.kol-toda.co.il/pninei/bereshit/">🗂 לכל המבדקים ולכתרי הכיתות</a>';
   document.getElementById('again').onclick = function(){ setup(); runRound(0); };
   fetch(CONFIG.API_URL, { method: 'POST', body: JSON.stringify({ id: who.id, name: who.name, cls: who.cls, school: who.school, score: score,
     game: isClass ? CONFIG.CLASS_GAME_ID : CONFIG.GAME_ID }) })
